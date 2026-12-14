@@ -21,13 +21,13 @@ Publications
 
 <u>Manuscripts in process:</u>
 
-Han, X., **M. Hu**, X. Cui, and Z. Li\* (2026). Lander resonance in response to wind and marsquakes as possible origin of InSight's 2.4 Hz seismic noise. *in revision*.
-
 Pei, Z., **M. Hu**, S. Wang, Y. Fu, and Z. Li\* (2026). Deep Clustering of Distributed Acoustic Sensing Signals for Tunneling Monitoring. *in preparation*.
 
 Hong, H.\*, **M. Hu**, Y. Sheng\*, H. Song, X. Han, B. Wang, Z. Li, H. Yao, J. Liu\* (2026). Seafloor fiber arrays resolve storm-wave pathways into microseisms. *to be submitted*.
 
 <u>Published papers:</u>
+
+[5] Han, X., **M. Hu**, X. Cui, and Z. Li\* (2026). Lander resonance in response to wind and marsquakes as possible origin of InSight's 2.4 Hz seismic noise. *Earth Planet. Phys., accepted*.
 
 [4] Li, C., **M. Hu**, G. Ye, S. Wang, Y. Fu, Z. Pei, H. Yao, Z. Li\* (2026). 2D Near-Surface Shear Velocity Structure in Guangzhou Metro Tunneling Area from Distributed Acoustic Sensing. *Earthq. Res. Adv.*. [[LINK]](https://www.sciencedirect.com/science/article/pii/S277246702600076X)
 
